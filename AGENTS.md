@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the self-contained demonstration state in the shared workspace provider so all screens read the same analyses and corpus without external services.
+- Implement compliance simulation as pure structured-rule functions with source snapshots; source verification never implies verified interpretation.
+- Preserve official baselines when simulating amendments, and downgrade user-edited source text to unverified so fictional changes cannot inherit statutory authority.
+- Keep legal-engine regression tests alongside the existing tests and all visual tokens in the global design system.
